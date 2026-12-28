@@ -1,4 +1,4 @@
-import foto from '../assets/anaCarolina.png'
+import foto from '../assets/anaCarolina.webp'
 import { apresentacao, links, paleta } from '../dados'
 import { Robo } from './Robo'
 import './Abertura.css'

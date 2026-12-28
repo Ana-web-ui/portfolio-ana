@@ -3,6 +3,7 @@
 export const menu = [
   { texto: 'Habilidades', href: '#habilidades' },
   { texto: 'Projetos', href: '#projetos' },
+  { texto: 'Certificados', href: '#certificados' },
   { texto: 'Contato', href: '#contato' },
 ]
 

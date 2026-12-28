@@ -1,5 +1,6 @@
 import { Abertura } from './components/Abertura'
 import { Cabecalho } from './components/Cabecalho'
+import { Certificados } from './components/Certificados'
 import { Contato } from './components/Contato'
 import { Habilidades } from './components/Habilidades'
 import { Projetos } from './components/Projetos'
@@ -14,6 +15,7 @@ export default function App() {
       <Abertura />
       <Habilidades />
       <Projetos />
+      <Certificados />
       <Contato />
     </div>
   )
