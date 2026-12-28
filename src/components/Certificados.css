@@ -1,0 +1,153 @@
+.certificados {
+  padding: 72px var(--margem) 80px;
+  background: var(--design);
+  color: var(--design-texto);
+}
+
+.certificados h2 {
+  margin: 0 0 40px;
+  font-family: Caveat, cursive;
+  font-size: clamp(60px, 6vw, 84px);
+  line-height: 0.95;
+  font-weight: 700;
+}
+
+.certificados h3 {
+  margin: 0 0 28px;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.certificados ul {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.certificados strong {
+  display: block;
+  font-weight: 800;
+}
+
+.certificados span {
+  display: block;
+  margin-top: 4px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* Os três certificados com selo */
+.certificados-selos {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.certificados-selos li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.certificados-selos strong {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.selo {
+  flex: none;
+  width: 140px;
+}
+
+.selo-ouro {
+  --metal: #ffd21f;
+  --brilho: #ffe98a;
+}
+
+.selo-prata {
+  --metal: #b9bfd0;
+  --brilho: #e9ecf4;
+}
+
+.selo-bronze {
+  --metal: #e08a4f;
+  --brilho: #f7c49c;
+}
+
+.selo path,
+.selo circle {
+  stroke: #2e1065;
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.selo-fita {
+  fill: #ec4899;
+}
+
+.selo-borda {
+  fill: var(--metal);
+}
+
+.selo-centro {
+  fill: var(--brilho);
+}
+
+.selo text {
+  fill: #2e1065;
+  font-family: Nunito, system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+/* Os cursos, em uma linha de quatro */
+.certificados-selos + h3 {
+  margin-top: 56px;
+}
+
+.certificados-cursos {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 32px;
+}
+
+.certificados-cursos li {
+  padding-top: 16px;
+  border-top: 2px solid currentColor;
+}
+
+.certificados-cursos strong {
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+@media (max-width: 1100px) {
+  .certificados-selos li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .certificados-cursos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .certificados {
+    padding-block: 52px 60px;
+  }
+
+  .certificados-selos {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .certificados-selos li {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .selo {
+    width: 110px;
+  }
+}
