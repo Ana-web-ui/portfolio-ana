@@ -12,9 +12,11 @@ const SOL =
 const LUA = 'M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z'
 
 export function Cabecalho({ clima, onTrocarClima }: CabecalhoProps) {
+  const acao = clima === 'dia' ? 'Mudar para noite' : 'Mudar para dia'
+
   return (
     <header className="cabecalho">
-      <a className="cabecalho-nome" href="/">
+      <a className="cabecalho-nome" href="./">
         Ana Leite
       </a>
 
@@ -26,11 +28,16 @@ export function Cabecalho({ clima, onTrocarClima }: CabecalhoProps) {
         ))}
       </nav>
 
-      <button type="button" className="cabecalho-clima" onClick={onTrocarClima}>
+      <button
+        type="button"
+        className="cabecalho-clima"
+        onClick={onTrocarClima}
+        aria-label={acao}
+        title={acao}
+      >
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d={clima === 'dia' ? SOL : LUA} />
         </svg>
-        Clima: {clima}
       </button>
     </header>
   )
