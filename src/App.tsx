@@ -1,6 +1,7 @@
 import { Abertura } from './components/Abertura'
 import { Cabecalho } from './components/Cabecalho'
 import { Contato } from './components/Contato'
+import { Habilidades } from './components/Habilidades'
 import { Projetos } from './components/Projetos'
 import { useClima } from './hooks/useClima'
 
@@ -11,6 +12,7 @@ export default function App() {
     <div className="pagina">
       <Cabecalho clima={clima} onTrocarClima={trocarClima} />
       <Abertura />
+      <Habilidades />
       <Projetos />
       <Contato />
     </div>

@@ -1,0 +1,87 @@
+.habilidades {
+  padding: 72px var(--margem) 80px;
+  background: var(--design);
+  color: var(--design-texto);
+}
+
+.habilidades h2 {
+  margin: 0 0 48px;
+  font-family: Caveat, cursive;
+  font-size: clamp(60px, 6vw, 84px);
+  line-height: 0.95;
+  font-weight: 700;
+}
+
+/* Cada grupo: título à esquerda, tecnologias à direita */
+.habilidades-grupo {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px 40px;
+  padding: 32px 0;
+  border-top: 2px solid currentColor;
+}
+
+.habilidades-grupo:last-child {
+  padding-bottom: 0;
+}
+
+.habilidades h3 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.habilidades ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 28px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.habilidades li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.habilidades-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.habilidades-logo svg {
+  width: 34px;
+  height: 34px;
+}
+
+.habilidades strong {
+  display: block;
+  font-size: 19px;
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.habilidades-onde {
+  display: block;
+  font-size: 15px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .habilidades {
+    padding-block: 52px 60px;
+  }
+
+  .habilidades-grupo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

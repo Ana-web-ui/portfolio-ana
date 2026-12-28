@@ -1,11 +1,7 @@
 // Os textos e links da página ficam aqui, para mudar sem mexer nos componentes.
 
-// Só "Habilidades" ainda leva ao site atual.
-// Quando essa seção existir neste projeto, troque o endereço por '#habilidades'.
-const SITE_ATUAL = 'https://newportifolio-hazel.vercel.app/'
-
 export const menu = [
-  { texto: 'Habilidades', href: `${SITE_ATUAL}#habilidades` },
+  { texto: 'Habilidades', href: '#habilidades' },
   { texto: 'Projetos', href: '#projetos' },
   { texto: 'Contato', href: '#contato' },
 ]
