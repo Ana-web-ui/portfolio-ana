@@ -1,0 +1,192 @@
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.projetos {
+  background: var(--codigo);
+  color: var(--codigo-texto);
+}
+
+.projetos h2 {
+  margin: 0;
+  padding: 72px var(--margem) 0;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: clamp(38px, 4.4vw, 58px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+/* Cada projeto é uma faixa: telas de um lado, texto do outro */
+.projeto {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 40px clamp(40px, 6vw, 88px);
+  padding: 72px var(--margem);
+  background: var(--codigo);
+  color: var(--codigo-texto);
+}
+
+/* Um sim, um não: fundo do lado "design" e colunas invertidas */
+.projeto:nth-of-type(even) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  background: var(--design);
+  color: var(--design-texto);
+}
+
+.projeto:nth-of-type(even) .projeto-telas {
+  order: 1;
+}
+
+.projeto-telas {
+  position: relative;
+}
+
+.projeto-telas.com-celular {
+  padding: 0 9% 48px 0;
+}
+
+.projeto-janela {
+  overflow: hidden;
+  border: 3px solid var(--tinta);
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.projeto:nth-of-type(odd) .projeto-janela {
+  border-color: #c4a1ff;
+}
+
+.projeto-janela img {
+  display: block;
+  width: 100%;
+}
+
+.projeto-barra {
+  display: flex;
+  gap: 8px;
+  padding: 12px 14px;
+  background: #c4a1ff;
+}
+
+.projeto-barra span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ec4899;
+}
+
+.projeto-barra span:nth-child(2) {
+  background: #ffe14a;
+}
+
+.projeto-barra span:nth-child(3) {
+  background: #7dd3fc;
+}
+
+.projeto-celular {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 23%;
+  border: 5px solid #ffe14a;
+  border-radius: 20px;
+}
+
+.projeto-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 600;
+}
+
+.projeto-texto h3,
+.projeto-texto p {
+  margin: 0;
+}
+
+.projeto-texto h3 {
+  font-family: Caveat, cursive;
+  font-size: clamp(52px, 5vw, 68px);
+  line-height: 0.95;
+}
+
+.projeto-texto .projeto-resumo {
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.projeto-tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.projeto-tecnologias li {
+  padding: 4px 12px;
+  border: 2px solid currentColor;
+  border-radius: 8px;
+}
+
+.projeto-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+}
+
+.projeto-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 50px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.projeto-links .projeto-ver {
+  padding: 0 26px;
+  border-radius: 14px;
+  background: #ffe14a;
+  color: #2e1065;
+  text-decoration: none;
+}
+
+.projeto-links .projeto-ver:hover {
+  text-decoration: underline;
+}
+
+/* Telas menores: imagem em cima, texto embaixo */
+@media (max-width: 900px) {
+  .projeto,
+  .projeto:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 52px;
+  }
+
+  .projeto:nth-of-type(even) .projeto-telas {
+    order: 0;
+  }
+
+  .projeto-celular {
+    border-width: 4px;
+    border-radius: 14px;
+  }
+
+  .projeto-telas.com-celular {
+    padding-bottom: 32px;
+  }
+}

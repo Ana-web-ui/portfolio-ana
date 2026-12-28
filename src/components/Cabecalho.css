@@ -1,0 +1,55 @@
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 22px var(--margem);
+  background: var(--codigo);
+  color: var(--codigo-texto);
+  font-weight: 600;
+}
+
+.cabecalho-nome {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.cabecalho-menu {
+  display: flex;
+  gap: 28px;
+  margin-left: auto;
+}
+
+.cabecalho-menu a {
+  padding: 12px 0;
+}
+
+.cabecalho-clima {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 2px solid currentColor;
+  border-radius: 14px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.cabecalho-clima svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 720px) {
+  .cabecalho-menu {
+    display: none;
+  }
+}
